@@ -1,0 +1,6 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260715T062217Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: PROC PRINT data=sashelp.class
+
+NOTE: PROC PRINT completed: 19 observations printed, 5 variables

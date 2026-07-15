@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-07-15T16:31:22Z",
+  "_captured_run_id": "r_99c1e4ab410d419bba02131659621e8e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: PROC PRINT data=sashelp.class",
+    "NOTE: PROC PRINT completed: 19 observations printed, 5 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

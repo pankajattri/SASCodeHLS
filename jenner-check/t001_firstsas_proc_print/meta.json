@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_firstsas_proc_print",
+  "source_file": "FirstSas.sas",
+  "source_blob_sha": "ecb52e8a2552d43c06e5bc685ec0850dce5a2f7b",
+  "source_commit": "9779ff7accfdce1e580a9eb3b21016b467c3236b",
+  "notes": "Byte-identical copy of FirstSas.sas: 'proc print data=sashelp.class; run;'. Self-contained (sashelp.class ships with the engine); no data substitution or path rewrite needed. Autoexec only caps input rows (options obs=100). Run prints 19 obs / 5 vars, no warnings, reproducible across two POSTs."
+}
